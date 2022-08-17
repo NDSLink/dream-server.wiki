@@ -1,4 +1,3 @@
-# /gsio/gw
 This route is the heart of Game Sync. It's name stands for likely stands for `/(g)ame(s)ync/gw`
 
 # Actions
